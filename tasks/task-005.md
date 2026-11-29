@@ -1,7 +1,7 @@
 ---
 id: task-005
 title: 上游审查与反馈跟进
-status: todo
+status: doing
 depends_on: [task-004]
 created: 2026-11-29
 ---
@@ -14,4 +14,10 @@ created: 2026-11-29
 
 ## 不做
 不自行合并上游，不为取得合并扩展无关功能。
+
+## 初始状态（2026-11-29）
+
+- [Issue #157](https://github.com/Mirix-AI/MIRIX/issues/157) 和 [PR #158](https://github.com/Mirix-AI/MIRIX/pull/158) 均已打开。PR 指向代码提交 [662f79d](https://github.com/zzp-elio/MIRIX/commit/662f79d165860f112c5a0f865bfd3e6833bf594d)，等待维护者反馈，尚无人工审查意见。Copilot 报告配额不足，未生成审查意见。
+- `license/cla` 为 pending。CLA Assistant 已发出签署请求，等贡献者本人处理。[CLA Assistant 评论](https://github.com/Mirix-AI/MIRIX/pull/158#issuecomment-7251602963)
+- 上游 Tests 工作流状态为 `action_required`，该 run 没有启动测试 job。[Tests 工作流](https://github.com/Mirix-AI/MIRIX/actions/runs/46231647013)
 

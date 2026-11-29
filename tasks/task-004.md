@@ -1,7 +1,7 @@
 ---
 id: task-004
 title: 发布上游 Issue 与 PR
-status: todo
+status: done
 depends_on: [task-003]
 created: 2026-11-29
 ---
@@ -16,4 +16,11 @@ created: 2026-11-29
 
 ## 不做
 不替维护者批准/合并，不提交管理分支。
+
+## 发布记录（2026-11-29）
+
+- 发布前核对 `Mirix-AI/MIRIX:main` 为 `9077e4b229dd8f61c5703b431a97788c6b61acfb`，Fork 修复分支为 `662f79d165860f112c5a0f865bfd3e6833bf594d`。对上游已开及已关的 Issue/PR 检索 Unicode、`anchor_canonical_key`、hypergraph、Chinese 和 non-ASCII，未发现同一缺陷或修复。同一 Fork 分支此前也没有 PR。
+- 先发布英文 [Issue #157](https://github.com/Mirix-AI/MIRIX/issues/157)，随后发布 [PR #158](https://github.com/Mirix-AI/MIRIX/pull/158)。GitHub 已确认 `Fixes #157` 关联、目标 `Mirix-AI/MIRIX:main` 和来源 `zzp-elio/MIRIX:codex/v7-unicode-anchors`。发布时 Issue 与 PR 均为 open，PR 为正式审查状态。
+- 核对远端 PR 差异只有 `mirix/services/graph_memory_manager_v7.py`、`tests/test_memory_identity_regressions.py`、`tests/test_v7_unicode_ingestion.py`。公开复现仅含合成数据。发布前复跑 154 项定向测试通过，10,000 个确定性 ASCII 输入的 Canonical Key 逐字节相同。PR 记录了真实隔离 Neo4j 5.26.6 实验和本地未运行全量测试的限制。
+- 上游实际检查及反馈状态转交 [task-005](task-005.md)。
 
