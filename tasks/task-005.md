@@ -1,7 +1,7 @@
 ---
 id: task-005
 title: 上游审查与反馈跟进
-status: doing
+status: blocked
 depends_on: [task-004]
 created: 2026-11-29
 ---
@@ -21,3 +21,8 @@ created: 2026-11-29
 - `license/cla` 为 pending。CLA Assistant 已发出签署请求，等贡献者本人处理。[CLA Assistant 评论](https://github.com/Mirix-AI/MIRIX/pull/158#issuecomment-7251602963)
 - 上游 Tests 工作流状态为 `action_required`，该 run 没有启动测试 job。[Tests 工作流](https://github.com/Mirix-AI/MIRIX/actions/runs/46231647013)
 
+## 状态复核（2026-11-30）
+
+- PR #158 和 Issue #157 仍开放，PR head 仍为 `662f79d`。`license/cla` 已通过，仍待维护者反馈和有结论的测试检查。按一次只做一张进行中任务的规则，跟进暂记 blocked，调查期间不更新 PR。
+
+- 该 SHA 的两次上游运行 [46231647013](https://github.com/Mirix-AI/MIRIX/actions/runs/46231647013) 与 [46340363884](https://github.com/Mirix-AI/MIRIX/actions/runs/46340363884) 分别为 `failure` 和 `action_required`，API 返回的 jobs 均为空，不能据此判定代码测试通过或失败。
