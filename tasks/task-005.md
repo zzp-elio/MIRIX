@@ -26,3 +26,8 @@ created: 2026-11-29
 - PR #158 和 Issue #157 仍开放，PR head 仍为 `662f79d`。`license/cla` 已通过，仍待维护者反馈和有结论的测试检查。按一次只做一张进行中任务的规则，跟进暂记 blocked，调查期间不更新 PR。
 
 - 该 SHA 的两次上游运行 [46231647013](https://github.com/Mirix-AI/MIRIX/actions/runs/46231647013) 与 [46340363884](https://github.com/Mirix-AI/MIRIX/actions/runs/46340363884) 分别为 `failure` 和 `action_required`，API 返回的 jobs 均为空，不能据此判定代码测试通过或失败。
+
+## 扩充后的上游检查（2026-11-30）
+
+- [PR #158](https://github.com/Mirix-AI/MIRIX/pull/158) 仍开放，最终 Head 为 `f6bee8f9b73278ced46fee1aba363eb67cdb6bdf`。未发现维护者新的要求；继续等待人工评审。
+- 最终 Head 的 `license/cla` 为 `SUCCESS`。[Tests 运行 46387769150](https://github.com/Mirix-AI/MIRIX/actions/runs/46387769150) 已结束，结论为 `action_required`，GitHub jobs API 返回 0 个 job。本地 330 项定向验证与独立 PostgreSQL 验证见 task-011，全量未运行。

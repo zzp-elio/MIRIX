@@ -4,7 +4,9 @@
 
 ## 当前焦点（2026-11-30）
 
-首个 PR 修复 V7 写入的 Unicode 实体名称。已在上游发布 [Issue #157](https://github.com/Mirix-AI/MIRIX/issues/157) 和 [PR #158](https://github.com/Mirix-AI/MIRIX/pull/158)，两者均为 open。PR 从 Fork 的 `codex/v7-unicode-anchors` 提交 [662f79d](https://github.com/zzp-elio/MIRIX/commit/662f79d165860f112c5a0f865bfd3e6833bf594d) 指向上游 `main` 的发布基线 [9077e4b](https://github.com/Mirix-AI/MIRIX/commit/9077e4b229dd8f61c5703b431a97788c6b61acfb)。task-004 已完成。task-005 暂停在外部审查阶段，CLA 已通过。task-006 调研已收口，task-008～010 已在独立分支 `codex/v7-chinese-retrieval` 完成三组代码提交，实现与隔离验收见[记录](docs/research/v7-chinese-memory-implementation.md)。ChatGPT 已认可整体方案，task-011 完成三个提交前边界，最终 `f6bee8f`。见[英文维护者说明](docs/research/v7-unicode-memory-maintainer-notes.md)，等待用户确认上游发布方式。
+已按用户授权扩充上游 [PR #158](https://github.com/Mirix-AI/MIRIX/pull/158)，保留 `Fixes #157` 及原来源分支。`zzp-elio/MIRIX:codex/v7-unicode-anchors` 已 fast-forward 至 `f6bee8f9b73278ced46fee1aba363eb67cdb6bdf`，向 `Mirix-AI/MIRIX:main` 提交 6 个独立提交和 20 个代码及测试文件。已更新标题、英文正文并[说明范围变化](https://github.com/Mirix-AI/MIRIX/pull/158#issuecomment-7273823960)。
+
+PR 仍开放，`license/cla` 已通过。[Tests](https://github.com/Mirix-AI/MIRIX/actions/runs/46387769150) 为 `action_required`，未启动测试 job。task-005 仍等待上游维护者反馈及 CI。实现与验收见[隔离记录](docs/research/v7-chinese-memory-implementation.md)和[英文维护者说明](docs/research/v7-unicode-memory-maintainer-notes.md)。
 
 ## 任务索引
 

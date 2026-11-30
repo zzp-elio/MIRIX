@@ -21,3 +21,7 @@ created: 2026-11-30
 - 单个 Han 关键词按字符召回，PostgreSQL、SQLite 和技能 BM25 均已验证。修正单字验收触发的 Knowledge Vault 严格分支重复行。双字和长词继续按既有 Han 相邻单元匹配。
 - 定向 330 通过，包含 #158 的 154 项。真实 PostgreSQL 关键词 7 项、技能 19 项通过。与 `96d4b89` 对照未新增 Ruff 或 Pyright 诊断。未跑全量，沿用上一轮已记录的性能数据。
 - [英文维护者说明](../docs/research/v7-unicode-memory-maintainer-notes.md)，包含完整 diff、最小复现、实际结果和限制。未发布上游 Issue 或 PR。
+
+## 上游发布记录（2026-11-30）
+
+- 用户授权扩充现有 [PR #158](https://github.com/Mirix-AI/MIRIX/pull/158)。最终 `f6bee8f9b73278ced46fee1aba363eb67cdb6bdf` 已通过 fast-forward 推送至原来源分支，英文说明已成为 PR 正文，另发表了[范围变更评论](https://github.com/Mirix-AI/MIRIX/pull/158#issuecomment-7273823960)。发布验收见 [task-004](task-004.md)，后续上游评审和 CI 见 [task-005](task-005.md)。
