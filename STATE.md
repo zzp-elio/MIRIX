@@ -4,7 +4,7 @@
 
 ## 当前焦点（2026-11-30）
 
-首个 PR 修复 V7 写入的 Unicode 实体名称。已在上游发布 [Issue #157](https://github.com/Mirix-AI/MIRIX/issues/157) 和 [PR #158](https://github.com/Mirix-AI/MIRIX/pull/158)，两者均为 open。PR 从 Fork 的 `codex/v7-unicode-anchors` 提交 [662f79d](https://github.com/zzp-elio/MIRIX/commit/662f79d165860f112c5a0f865bfd3e6833bf594d) 指向上游 `main` 的发布基线 [9077e4b](https://github.com/Mirix-AI/MIRIX/commit/9077e4b229dd8f61c5703b431a97788c6b61acfb)。task-004 已完成。task-005 暂停在外部审查阶段，CLA 已通过。task-006 已完成中文 Frame 写入、图检索与 BM25 的隔离调研。使用 `662f79d` 为后续修复分支基线，[审查报告](docs/research/v7-chinese-memory-investigation.md) 待用户确认后实施。
+首个 PR 修复 V7 写入的 Unicode 实体名称。已在上游发布 [Issue #157](https://github.com/Mirix-AI/MIRIX/issues/157) 和 [PR #158](https://github.com/Mirix-AI/MIRIX/pull/158)，两者均为 open。PR 从 Fork 的 `codex/v7-unicode-anchors` 提交 [662f79d](https://github.com/zzp-elio/MIRIX/commit/662f79d165860f112c5a0f865bfd3e6833bf594d) 指向上游 `main` 的发布基线 [9077e4b](https://github.com/Mirix-AI/MIRIX/commit/9077e4b229dd8f61c5703b431a97788c6b61acfb)。task-004 已完成。task-005 暂停在外部审查阶段，CLA 已通过。task-006 调研已收口，task-008～010 已在独立分支 `codex/v7-chinese-retrieval` 完成三组代码提交，最新 `96d4b89`。等 ChatGPT 复审后再决定上游提交方式。见[实现及隔离验收](docs/research/v7-chinese-memory-implementation.md)。
 
 ## 任务索引
 
@@ -15,5 +15,8 @@
 - [task-005](tasks/task-005.md) | blocked | 上游审查与反馈跟进
 - [task-006](tasks/task-006.md) | done | 中文图检索适配调研与质量验证
 - [task-007](tasks/task-007.md) | todo | PalBot 使用修复版与历史派生图恢复评估
+- [task-008](tasks/task-008.md) | done | Frame Unicode 元数据与引号覆盖
+- [task-009](tasks/task-009.md) | done | V7 中文超图检索
+- [task-010](tasks/task-010.md) | done | 中文关键词检索与联合验收
 
 用户已授权 task-006 的调研。task-007 仍待确认，正式数据与部署不在本轮范围。详见 AGENTS.md。
